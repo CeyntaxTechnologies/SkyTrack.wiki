@@ -3,7 +3,7 @@ Welcome to the SkyTrack wiki!
 Sky Track — Aircraft Detection System
 Overview
 
-Sky Track is an educational aircraft detection system designed to demonstrate how computer vision and AI can identify airborne objects using only a standard webcam. The project exists to explore real-world applications such as object detection, classification, and basic tracking, without the need for specialized hardware.
+Sky Track is an educational aircraft detection system designed to demonstrate how computer vision can identify airborne objects using only a standard webcam. The project exists to explore real-world applications such as object detection, classification, and tracking, without the need for specialized hardware.
 
 Sky Track showcases how modern algorithms can be trained or adapted to detect aircraft at low cost, making it an ideal reference project for students, hobbyists, and researchers learning about computer vision.
 
