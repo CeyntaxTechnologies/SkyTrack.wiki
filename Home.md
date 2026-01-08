@@ -107,6 +107,6 @@ Web dashboard or API interface
 
 Disclaimer
 
-This project is for educational and learning purposes only. It is not intended for aviation control, defense purposes, or commercial surveillance systems.
+This project is strictly for educational, research, and learning purposes only.
 
 Dushshantha Rajkumar 2025 Ceyntax Technologies | www.ceyntax.com
